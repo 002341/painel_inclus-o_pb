@@ -1,7 +1,7 @@
-geopandas 
-streamlit
+treamlit
 pandas
 numpy
+geopandas
 plotly
-folium 
-st_folium 
+folium
+streamlit-folium
